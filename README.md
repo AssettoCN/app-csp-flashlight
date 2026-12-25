@@ -11,6 +11,8 @@
 
 ## 安装方式
 
+可通过 OpenShelf 游戏内伴侣一键热装（[商店详情页](https://openshelf.acmods.cn/apps/csp-flashlight)）。也可选择下方两种手动安装方式之一。
+
 本独立版采用独立目录名 `csp-flashlight`（对应主脚本 `csp-flashlight.lua`），以避免覆盖 CSP 自带的原生 `Flashlight` 应用。
 
 ### 方式一：通过 Release 压缩包安装（推荐）
